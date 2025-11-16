@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layout.StackLayout", "Layout.StackLayout\Layout.StackLayout.csproj", "{EE0EDF0A-5441-48F2-A1CB-6C48015D4307}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layouts.Grid", "Layouts.Grid\Layouts.Grid.csproj", "{D0C68617-63E1-4B7E-B726-54610F8954B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE0EDF0A-5441-48F2-A1CB-6C48015D4307}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE0EDF0A-5441-48F2-A1CB-6C48015D4307}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE0EDF0A-5441-48F2-A1CB-6C48015D4307}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE0EDF0A-5441-48F2-A1CB-6C48015D4307}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0C68617-63E1-4B7E-B726-54610F8954B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0C68617-63E1-4B7E-B726-54610F8954B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0C68617-63E1-4B7E-B726-54610F8954B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0C68617-63E1-4B7E-B726-54610F8954B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45064E08-1239-4600-AF2E-D3BAB73CA607}
+	EndGlobalSection
+EndGlobal
